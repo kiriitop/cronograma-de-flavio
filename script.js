@@ -9,9 +9,9 @@ window.addEventListener('DOMContentLoaded', () => {
   // Data: 16/11/2025
   const startDate = new Date(2025, 10, 16, 0, 0, 0);
 
-  const titleText = "Para você, meu amor";
+  const titleText = "Para você, meu xuxu";
   const bodyText = "Desde que você entrou na minha vida, tudo ganhou mais cor, sentido e leveza. Cada detalhe seu me faz ter certeza de que encontrei o meu lugar favorito no mundo.";
-  const signatureText = "Com todo o meu amor, sempre seu.";
+  const signatureText = "Com todo o meu amor, Flávinho.";
 
   const phrase = "I love you";
   const totalLayers = 5;
