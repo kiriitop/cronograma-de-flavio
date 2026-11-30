@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entra no meu coração</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="start-screen">
+    <button id="enter-btn" type="button">Entra no meu coração</button>
+  </div>
+
+  <div id="heart-screen">
+    <div class="bg-overlay"></div>
+
+    <div class="main-content">
+      <div class="message-box">
+        <h1 id="typed-title"></h1>
+        <p id="typed-body"></p>
+        <p id="typed-signature" class="signature"></p>
+      </div>
+
+      <div class="heart-box">
+        <div id="heart-container"></div>
+        <div class="center-text"></div>
+      </div>
+    </div>
+
+    <div class="footer-counter">
+      <span class="label">Estamos juntos há</span>
+      <div class="counter-grid">
+        <div class="unit"><strong id="days">0</strong><span>dias</span></div>
+        <div class="unit"><strong id="hours">00</strong><span>horas</span></div>
+        <div class="unit"><strong id="minutes">00</strong><span>minutos</span></div>
+        <div class="unit"><strong id="seconds">00</strong><span>segundos</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
